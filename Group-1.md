@@ -58,3 +58,5 @@ TODO
   * He's the landlord, wants to expand his real estate empire across the Sword Coast
   * Will discuss plans with Alva and order him to secure new real estate prospects in any villages he visits
   * He will be very busy, and will check back in with Alva in a month
+  * players can inspect potential homes to lower prices, and haggle prices
+  * Not sure what the patron wants just yet, but perhaps players could visit old homes and find cultists living there, or demonic interior decorators
