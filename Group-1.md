@@ -52,8 +52,14 @@ Session 4
 * They will level up next session
 * We did all this in 2 hours wtf
 
-TODO
+Session 5 Walkthrough
 ---
+- [] Alva's Patron
+- [] Rat intro
+- [] Journey to New Rat City
+- [] Rat Mafia explanation
+- [] Raturday Night Live or Journey through the tunnels
+
 * Have Alva's Patron show up at his house
   * He's the landlord, wants to expand his real estate empire across the Sword Coast
   * Will discuss plans with Alva and order him to secure new real estate prospects in any villages he visits
