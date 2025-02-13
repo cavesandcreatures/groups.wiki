@@ -70,10 +70,11 @@ Session 5 Walkthrough
   * players can inspect potential homes to lower prices, and haggle prices
   * Not sure what the patron wants just yet, but perhaps players could visit old homes and find cultists living there, or demonic interior decorators
 
+
 - Met John the demon who told them to find houses all over 
   - He's a fiend
 - They make their way down to NRC
 - Got some money for taking credit for the Mine Flayer's contract
 - Went to the Torch Club and met Frank
 - Performed for Raturday Night Live and impressed the Lucheeseano's
-- 
+- Made a deal with the Lucheeseano's to dig a new hole super fast and show NRC how powerful the Lucheeseano's are compared to the Curdlioni's
