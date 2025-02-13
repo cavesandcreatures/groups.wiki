@@ -73,3 +73,7 @@ Session 5 Walkthrough
 - Met John the demon who told them to find houses all over 
   - He's a fiend
 - They make their way down to NRC
+- Got some money for taking credit for the Mine Flayer's contract
+- Went to the Torch Club and met Frank
+- Performed for Raturday Night Live and impressed the Lucheeseano's
+- 
