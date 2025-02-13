@@ -69,3 +69,7 @@ Session 5 Walkthrough
   * He will be very busy, and will check back in with Alva in a month
   * players can inspect potential homes to lower prices, and haggle prices
   * Not sure what the patron wants just yet, but perhaps players could visit old homes and find cultists living there, or demonic interior decorators
+
+- Met John the demon who told them to find houses all over 
+  - He's a fiend
+- They make their way down to NRC
