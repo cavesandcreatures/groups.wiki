@@ -16,3 +16,6 @@ Jesse - Lairdo
 Katie - Kozmira
 - Tiefling Barbarian
 - Sister to Cosmira
+
+
+The group avoided Goblin Jail and then managed to convince Marsh that HE should go to Goblin Jail. They got him in there, met Nerdsworth, got Marsh's amulet, and released Nerdsworth. They're now working together with Nerdsworth to get the timepiece back together.
